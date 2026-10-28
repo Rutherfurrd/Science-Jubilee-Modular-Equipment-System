@@ -7,7 +7,7 @@
 		(at -5.9 -0.1 90)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "3e476277-edee-4f9d-9798-76e8c72e417a")
+		(uuid "f35e0098-d0ac-4dee-9fe6-292e6c9e0c69")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 		(at 0 -8.8 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "7cb48064-e35d-4a57-943e-e59a35a1b6b4")
+		(uuid "3c8658a8-96de-4d08-bdf2-316614d77277")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "846226df-d51f-4383-a7f2-cedf1a0a9e6c")
+		(uuid "9fe269b5-acd9-4657-abb5-0f033aa5b72d")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1ea8743f-61c4-49a8-9cb8-66a7021d6da0")
+		(uuid "4fef7537-4754-4fbe-9d09-e45c6db89ed9")
 		(effects
 			(font
 				(size 1 1)
@@ -65,7 +65,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "38fa1af6-44c8-4ac3-8ddb-97ed69d9103b")
+		(uuid "82fdbc8e-3f10-480d-b29a-3b1a921c08f8")
 	)
 	(fp_poly
 		(pts
@@ -100,7 +100,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "c6198b0d-409d-4dcf-8888-66278721d617")
+		(uuid "1f383e42-616b-48d1-b4a9-fc81a5990d83")
 	)
 	(fp_circle
 		(center 0 0)
@@ -111,7 +111,7 @@
 		)
 		(fill no)
 		(layer "Edge.Cuts")
-		(uuid "7a58f887-8226-459f-9c20-5f21b4c34820")
+		(uuid "4227ccd6-2e57-464a-b453-f367af0111cb")
 	)
 	(fp_poly
 		(pts
@@ -146,13 +146,13 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "38268303-2429-439d-b9fa-d66d3c12c9bb")
+		(uuid "18b6763a-6bc0-4dc0-a780-2dff05cda5ed")
 	)
 	(fp_text user "+"
 		(at -3.3 -3.2 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "4f374d94-b01d-449f-a69d-e48e7fa2332e")
+		(uuid "de8a9b1f-dde7-4bd7-a708-8c471073635e")
 		(effects
 			(font
 				(size 1 1)
@@ -165,7 +165,7 @@
 		(at -3.3 4.2 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "58af582e-99c1-4010-a4e5-dc4a0d7c89fb")
+		(uuid "2a98af7b-dcb7-460d-aa26-7a0d98c4fa2b")
 		(effects
 			(font
 				(size 1 1)
@@ -178,7 +178,7 @@
 		(at 0 -7.3 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "48ce52af-c07c-4598-8123-8c1bd121b580")
+		(uuid "d9d8cfde-421d-4b71-9564-4643b6b9b6e6")
 		(effects
 			(font
 				(size 1 1)
@@ -187,22 +187,33 @@
 		)
 	)
 	(pad "1" thru_hole roundrect
-		(at 0 -3.65)
+		(at 0 -3.95)
 		(size 2.3 1.1)
 		(drill oval 1.7 0.5)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.5)
-		(uuid "42fd51f9-f68c-44f5-9aa6-740dc56f1463")
+		(uuid "e9caffde-251c-478f-9b0d-1580b30dc67c")
 	)
 	(pad "2" thru_hole roundrect
-		(at 0 3.65)
+		(at 0 3.95)
 		(size 2.3 1.1)
 		(drill oval 1.7 0.5)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.5)
-		(uuid "91272e65-6f10-4c9d-8432-9f3241715071")
+		(uuid "d9510a78-c341-4b3a-af44-99a6ebc9cc85")
 	)
 	(embedded_fonts no)
+	(model "C:/Users/rphj0/Documents/GitHub/Misc. 3D Models/GA12YN20/GA12YN20.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -90)
+		)
+	)
 )
